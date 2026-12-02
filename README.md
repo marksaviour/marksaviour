@@ -15,9 +15,9 @@
 
 - 🎓 MSc in Cybersecurity — **Merit (68.33)** — **King's College London**
 - 📜 BSc (Hons) in Cybersecurity — **First Class Honours** — **University of Wolverhampton**
-- 🔬 Currently working on my thesis: **Post-Quantum Signal — PQXDH**
+- 🔬 Completed research on **Post-Quantum Signal — PQXDH**
 - 🛡️ Interested in Network Security, Cryptography, and Ethical Hacking
-- 🌍 Currently Based in London although from Malta
+- 🌍 Currently based in London, although from Malta
 
 ---
 
