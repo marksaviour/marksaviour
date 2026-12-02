@@ -1,7 +1,7 @@
 <div align="center">
 
-# Hi, I'm Mark 👋
-### Cybersecurity Student @ KCL
+# Hi, I'm Mark Saviour 👋
+### Cybersecurity Graduate @ KCL
 
 [![Website](https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://marksaviour.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/marksaviour)
@@ -13,7 +13,7 @@
 
 ### 🧑‍💻 About Me
 
-- 🎓 MSc Cybersecurity student — **King's College London**
+- 🎓 MSc in Cybersecurity — **Merit (68.33)** — **King's College London**
 - 📜 BSc (Hons) in Cybersecurity — **First Class Honours** — **University of Wolverhampton**
 - 🔬 Currently working on my thesis: **Post-Quantum Signal — PQXDH**
 - 🛡️ Interested in Network Security, Cryptography, and Ethical Hacking
